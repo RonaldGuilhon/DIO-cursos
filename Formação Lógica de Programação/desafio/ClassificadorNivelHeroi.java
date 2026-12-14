@@ -12,7 +12,7 @@ public class ClassificadorNivelHeroi {
 
             System.out.print("Informe a quantidade de XP: ");
             int xp = scanner.nextInt();
-            scanner.nextLine(); // consome a quebra de linha pendente
+            scanner.nextLine(); 
 
             String nivel = classificarNivel(xp);
 
