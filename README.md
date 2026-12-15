@@ -12,6 +12,9 @@ Cada projeto/desafio fica em sua **própria branch** (branch órfã), para poder
 | Formação Lógica de Programação | Desafio de Projeto | Calculadora de Partidas Rankeadas | Java | [`desafio/calculadora-partidas-rankeadas`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/calculadora-partidas-rankeadas) |
 | Formação Lógica de Programação | Desafio de Código | Jornada do Herói | JavaScript | [`desafio/jornada-do-heroi`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/jornada-do-heroi) |
 | Formação Lógica de Programação | Desafio de Código | Pontos de Experiência | JavaScript | [`desafio/pontos-de-experiencia`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/pontos-de-experiencia) |
+| Formação Lógica de Programação | Desafio de Código | Capturando Pokémons Iniciais | JavaScript | [`desafio/capturando-pokemons-iniciais`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/capturando-pokemons-iniciais) |
+| Formação Lógica de Programação | Desafio de Código | Coleta de Tesouros no Dungeon | JavaScript | [`desafio/coleta-de-tesouros-no-dungeon`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/coleta-de-tesouros-no-dungeon) |
+| Formação Lógica de Programação | Desafio de Código | Geração de Biomas em um Mundo de Blocos | JavaScript | [`desafio/geracao-de-biomas-em-um-mundo-de-blocos`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/geracao-de-biomas-em-um-mundo-de-blocos) |
 
 ## Como compartilhar um projeto
 
