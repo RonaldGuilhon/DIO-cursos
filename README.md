@@ -9,6 +9,7 @@ Cada projeto/desafio fica em sua **própria branch** (branch órfã), para poder
 | Curso | Desafio | Linguagem | Branch |
 |---|---|---|---|
 | Formação Lógica de Programação | Classificador de Nível de Herói | Java | [`desafio/classificador-nivel-heroi`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/classificador-nivel-heroi) |
+| Formação Lógica de Programação | Calculadora de Partidas Rankeadas | Java | [`desafio/calculadora-partidas-rankeadas`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/calculadora-partidas-rankeadas) |
 
 ## Como compartilhar um projeto
 
