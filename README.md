@@ -15,6 +15,7 @@ Cada projeto/desafio fica em sua **própria branch** (branch órfã), para poder
 | Formação Lógica de Programação | Desafio de Código | Capturando Pokémons Iniciais | JavaScript | [`desafio/capturando-pokemons-iniciais`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/capturando-pokemons-iniciais) |
 | Formação Lógica de Programação | Desafio de Código | Coleta de Tesouros no Dungeon | JavaScript | [`desafio/coleta-de-tesouros-no-dungeon`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/coleta-de-tesouros-no-dungeon) |
 | Formação Lógica de Programação | Desafio de Código | Geração de Biomas em um Mundo de Blocos | JavaScript | [`desafio/geracao-de-biomas-em-um-mundo-de-blocos`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/geracao-de-biomas-em-um-mundo-de-blocos) |
+| Formação Lógica de Programação | Desafio de Código | Combinando Nomes de Pokémons | JavaScript | [`desafio/combinando-nomes-de-pokemons`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/combinando-nomes-de-pokemons) |
 
 ## Como compartilhar um projeto
 
