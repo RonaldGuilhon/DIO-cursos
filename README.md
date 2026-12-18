@@ -24,13 +24,18 @@ o monge atacou usando artes marciais
 o ninja atacou usando shuriken
 ```
 
+## Arquivos
+
+- `Heroi.java` — classe `Heroi` (atributos, construtor e método `atacar()`)
+- `Main.java` — classe de teste que cria os heróis e executa os ataques
+
 ## Como executar
 
 ```bash
-javac Heroi.java
-java Heroi
+javac Heroi.java Main.java
+java Main
 ```
 
 ## Conceitos aplicados
 
-Variáveis, operadores, estruturas de decisão (`if/else`) e classes/objetos (`Heroi` com atributos, construtor e métodos).
+Variáveis, operadores, estruturas de decisão (`switch`) e classes/objetos (`Heroi` com atributos, construtor e métodos).
