@@ -27,13 +27,30 @@ o ninja atacou usando shuriken
 ## Arquivos
 
 - `Heroi.java` — classe `Heroi` (atributos, construtor e método `atacar()`)
-- `Main.java` — classe de teste que cria os heróis e executa os ataques
+- `Main.java` — programa interativo: lê o nome, a idade e a classe do herói e pergunta se ele deseja atacar
 
 ## Como executar
 
 ```bash
 javac Heroi.java Main.java
 java Main
+```
+
+O programa pede, em sequência: **nome**, **idade**, **classe** (1-mago, 2-guerreiro, 3-monge, 4-ninja) e se **deseja atacar** (`sim`/`nao`). Respondendo `sim`, o herói ataca; respondendo `nao`, aparece a mensagem "Voce nao tem escolha!" e o ataque acontece mesmo assim.
+
+### Exemplo de uso
+
+```
+Digite o nome do heroi: Merlin
+Digite a idade do heroi: 120
+Escolha a classe do heroi:
+1 - mago
+2 - guerreiro
+3 - monge
+4 - ninja
+Opcao: 1
+Deseja atacar? (sim/nao): sim
+o mago atacou usando magia
 ```
 
 ## Conceitos aplicados
