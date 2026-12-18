@@ -10,6 +10,7 @@ Cada projeto/desafio fica em sua **própria branch** (branch órfã), para poder
 |---|---|---|---|---|
 | Formação Lógica de Programação | Desafio de Projeto | Classificador de Nível de Herói | Java | [`desafio/classificador-nivel-heroi`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/classificador-nivel-heroi) |
 | Formação Lógica de Programação | Desafio de Projeto | Calculadora de Partidas Rankeadas | Java | [`desafio/calculadora-partidas-rankeadas`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/calculadora-partidas-rankeadas) |
+| Formação Lógica de Programação | Desafio de Projeto | Escrevendo as Classes de um Jogo | Java | [`desafio/escrevendo-as-classes-de-um-jogo`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/escrevendo-as-classes-de-um-jogo) |
 | Formação Lógica de Programação | Desafio de Código | Jornada do Herói | JavaScript | [`desafio/jornada-do-heroi`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/jornada-do-heroi) |
 | Formação Lógica de Programação | Desafio de Código | Pontos de Experiência | JavaScript | [`desafio/pontos-de-experiencia`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/pontos-de-experiencia) |
 | Formação Lógica de Programação | Desafio de Código | Capturando Pokémons Iniciais | JavaScript | [`desafio/capturando-pokemons-iniciais`](https://github.com/RonaldGuilhon/DIO-cursos/tree/desafio/capturando-pokemons-iniciais) |
